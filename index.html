@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stopwatch Web App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <h1 class="title">
+  Stopwatch
+  <img src="img/stopwatch.png" alt="Logo" class="logo-inline">
+</h1>
+
+    <div id="display">00:00:00</div>
+  <div class="buttons">
+  <button id="startBtn" onclick="startStop()">Start</button>
+  <button id="resetBtn" onclick="reset()">Reset</button>
+  <button id="lapBtn" onclick="lap()">Lap</button>
+</div>
+    <div class="lap-container">
+  <ul id="laps"></ul>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
